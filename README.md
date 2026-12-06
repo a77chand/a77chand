@@ -12,10 +12,14 @@ lately i've been getting models to run right in the browser: no server, no uploa
 
 ### 📟 a little about me
 
-- **cs @ [waterloo](https://uwaterloo.ca/)** on the president's scholarship · incoming **architecture design co-op @ bmo**
-- prev **swe intern @ cholayil** · co-authored an **[ai bias poster](https://github.com/a77chand/portfolio/blob/main/src/assets/SIGCSE_Poster_Learning_Outcomes_LLM.pdf)** at sigcse 2025
+- **cs student @ [waterloo](https://uwaterloo.ca/)** on the president's scholarship
+- incoming **architecture design co-op @ bmo** (jan 2027)
+- building **[huddle](https://github.com/a77chand/huddle)**, an encrypted safety app for nights out with on-device ai
+- made **[ethicura ai](https://github.com/a77chand/ethicura-ai)**, a deepfake detector that runs in your browser
+- built a **[wildfire risk model](https://github.com/a77chand/wildfire-risk-prediction)** for all of b.c.
 - led dev on **[ap0geic 11](https://github.com/a77chand/apogeic)**, a **top 10** team at nasa space apps 2026
-- also made **[pac-man on real streets](https://github.com/a77chand/Pack_Ween1)** and **[tend](https://tend-daily-care.base44.app)**, a wellness app for caregivers
+- prev **swe intern @ cholayil**
+- co-authored an **[ai bias poster](https://github.com/a77chand/portfolio/blob/main/src/assets/SIGCSE_Poster_Learning_Outcomes_LLM.pdf)** at sigcse 2025
 
 ### 🧰 languages & tools
 
