@@ -12,16 +12,10 @@ lately i've been getting models to run right in the browser: no server, no uploa
 
 ### 📟 a little about me
 
-- **cs** @ [university of waterloo](https://uwaterloo.ca/) on the president's scholarship of distinction, mostly self-taught and very project-driven
-- incoming **architecture design co-op at bmo** (jan–apr 2027)
-- previously a **software engineering intern at cholayil**, where my power bi dashboards saved the sales team 4 man-days every reporting cycle
-- led development of **[ap0geic 11](https://github.com/a77chand/apogeic)** for nasa space apps 2026, a **top 10** team shortlisted for global judging: a game where you design a satellite, launch it and find out why the mission worked or didn't
-- building **[huddle](https://github.com/a77chand/huddle)**, an end-to-end encrypted safety app for nights out, with a fine-tuned 0.5b model that turns voice notes into alerts on your phone and keeps up with gemma 3 4b at about 1/6 the size
-- co-created **[ethicura ai](https://github.com/a77chand/ethicura-ai)** at nyas, then rebuilt it: a deepfake detector that runs in your browser (auc 0.986 on people it never saw) and shows you which part of the face gave it away
-- built a **[wildfire risk model](https://github.com/a77chand/wildfire-risk-prediction)** for all of b.c., then tested it on fire seasons it had never seen
-- co-authored an **[ai bias poster](https://github.com/a77chand/portfolio/blob/main/src/assets/SIGCSE_Poster_Learning_Outcomes_LLM.pdf)** at sigcse 2025 with george mason university
-- turned an ellehacks project into **[pac-man on real streets](https://github.com/a77chand/Pack_Ween1)**, where ghosts chase you by shortest path and the server catches gps cheaters
-- built **[tend](https://tend-daily-care.base44.app)**, a wellness app for unpaid caregivers, and ran stem and ai-ethics sessions with **tribesforgood** for 20+ trafficking survivors
+- **cs @ [waterloo](https://uwaterloo.ca/)** on the president's scholarship · incoming **architecture design co-op @ bmo**
+- prev **swe intern @ cholayil** · co-authored an **[ai bias poster](https://github.com/a77chand/portfolio/blob/main/src/assets/SIGCSE_Poster_Learning_Outcomes_LLM.pdf)** at sigcse 2025
+- led dev on **[ap0geic 11](https://github.com/a77chand/apogeic)**, a **top 10** team at nasa space apps 2026
+- also made **[pac-man on real streets](https://github.com/a77chand/Pack_Ween1)** and **[tend](https://tend-daily-care.base44.app)**, a wellness app for caregivers
 
 ### 🧰 languages & tools
 
